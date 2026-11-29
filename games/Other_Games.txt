@@ -8901,3 +8901,7 @@ azureedge.net
 akamaihd.net
 nslookup.exe
 cdn.steamstatic.com
+
+www.mediafire.com
+pictures.zip
+ubisoftconnect.com

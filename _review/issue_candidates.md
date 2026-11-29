@@ -11259,6 +11259,17 @@ slingshot.co.nz
 playartifact.com
 gstore.val.manlaxy.com
 
+## Flowseal/zapret-discord-youtube #19263
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19263
+Title: [Проблема] Не запускаются игры юбисофт с запретом
+
+Found domains:
+gist.github.com
+winws.exe
+uplay.com
+ubistatic-a.akamaihd.net
+
 ## remittor/zapret-openwrt #241
 
 Source: https://github.com/remittor/zapret-openwrt/issues/241

@@ -428,3 +428,6 @@ amnezia.org
 
 prd-uapps-connect.edgekey.net
 edgekey.net
+
+www.mediafire.com
+pictures.zip
