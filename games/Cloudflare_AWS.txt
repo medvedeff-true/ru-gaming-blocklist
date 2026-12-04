@@ -824,3 +824,14 @@ i.vgy.me
 
 ru-red.lol.sgp.pvp.net.cdn.cloudflare.net
 transfiles.ru
+
+akamaihd.net
+steamserver.net
+steamdeck.com
+steam-api.com
+store.steampowered.com
+steamcontent.com
+steam.tv
+steam-chat.com
+s.team
+steamgames.com

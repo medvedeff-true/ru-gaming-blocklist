@@ -19490,3 +19490,6 @@ ace-advt.sys
 
 www.mediafire.com
 pictures.zip
+
+avatars.akamai.steamstatic.com
+4d7555c417.js

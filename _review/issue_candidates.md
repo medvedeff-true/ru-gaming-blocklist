@@ -4608,7 +4608,6 @@ services.msc
 ## Flowseal/zapret-discord-youtube #9069
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/9069
-Title: [Проблема]
 
 Found domains:
 services.msc
@@ -4631,7 +4630,6 @@ services.msc
 ## Flowseal/zapret-discord-youtube #9114
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/9114
-Title: Отключает интернет при открытии новых вкладок/страниц и игр в стиме
 
 Found domains:
 services.msc
@@ -11269,6 +11267,46 @@ gist.github.com
 winws.exe
 uplay.com
 ubistatic-a.akamaihd.net
+
+## Flowseal/zapret-discord-youtube #19325
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19325
+Title: [Проблема]
+
+Found domains:
+gist.github.com
+winws2.exe
+
+## Flowseal/zapret-discord-youtube #19339
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19339
+Title: [Проблема] Запуск файлов
+
+Found domains:
+gist.github.com
+ucrtbase.exe
+winws2.exe
+static-assets-upload14168825879192941261.webp
+
+## Flowseal/zapret-discord-youtube #19342
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19342
+Title: Стим не грузит картинки, можно пофиксить запретом?
+
+Found domains:
+winws2.exe
+s.team
+akamaihd.net
+akamaitechnologies.com
+
+## Flowseal/zapret-discord-youtube #19367
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19367
+Title: [Проблема] PUBG 2612.1.1 - FFFFF Время подключения истекло
+
+Found domains:
+gist.github.com
+winws2.exe
 
 ## remittor/zapret-openwrt #241
 

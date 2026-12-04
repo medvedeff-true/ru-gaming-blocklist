@@ -936,3 +936,12 @@ live-video.net
 twitch.tv
 
 depot-ingest.discovery.steamserver.net
+
+avatars.akamai.steamstatic.com
+4d7555c417.js
+
+23.215.2.107
+23.215.2.123
+23.215.2.105
+62.115.252.170
+62.115.252.163
