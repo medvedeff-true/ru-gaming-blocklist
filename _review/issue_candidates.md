@@ -11319,6 +11319,23 @@ akamaihd.net
 akamaitechnologies.com
 winws2.exe
 
+Found IP/CIDR:
+155.133.224.0/19
+162.254.192.0/21
+185.25.180.0/22
+192.69.96.0/22
+205.196.6.0/24
+208.64.200.0/22
+208.78.164.0/22
+199.232.211.52
+2.23.90.177
+2.23.88.217
+104.123.68.98
+184.29.141.154
+23.73.4.222
+2a06:98c1:52::3
+2a02:26f0:e300::211:9312
+
 ## Flowseal/zapret-discord-youtube #19399
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19399
@@ -11334,6 +11351,46 @@ www.google.com
 
 Found IP/CIDR:
 ::
+
+## Flowseal/zapret-discord-youtube #19472
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19472
+Title: [Проблема]везде ошибки
+
+Found domains:
+gist.github.com
+winws2.exe
+easy.ac
+fab.com
+quixel.se
+quixel.com
+eac-cdn.com
+paragon.com
+spyjinx.com
+3lateral.com
+hyprsense.com
+sketchfab.com
+artstation.com
+roborecall.com
+twinmotion.com
+cubicmotion.com
+playparagon.com
+realityscan.com
+radgametools.com
+easyanticheat.net
+shadowcomplex.com
+battlebreakers.com
+capturingreality.com
+unrealtournament.com
+
+## Flowseal/zapret-discord-youtube #19493
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19493
+Title: [Проблема] с заходом на лицензионные сервера майнкрафт
+
+Found domains:
+gist.github.com
+winws2.exe
 
 ## remittor/zapret-openwrt #241
 

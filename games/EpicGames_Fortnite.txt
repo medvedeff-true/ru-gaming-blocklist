@@ -417,3 +417,5 @@ amnezia.org
 wifiman.com
 
 googlevideo.com
+
+winws2.exe
