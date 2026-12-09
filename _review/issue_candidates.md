@@ -11392,6 +11392,15 @@ Found domains:
 gist.github.com
 winws2.exe
 
+## Flowseal/zapret-discord-youtube #19577
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19577
+Title: [Проблема] Не получается войти в аккаунт Riot Game
+
+Found domains:
+gist.github.com
+winws2.exe
+
 ## remittor/zapret-openwrt #241
 
 Source: https://github.com/remittor/zapret-openwrt/issues/241
