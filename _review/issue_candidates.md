@@ -2446,7 +2446,6 @@ services.msc
 ## Flowseal/zapret-discord-youtube #6334
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/6334
-Title: [Проблема] у меня microsoft не грузит лицензию майнкрафта
 
 Found domains:
 services.msc
@@ -2656,7 +2655,6 @@ services.msc
 ## Flowseal/zapret-discord-youtube #6731
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/6731
-Title: WARHAMMER DARKTIDE
 
 Found domains:
 services.msc
@@ -11400,6 +11398,41 @@ Title: [Проблема] Не получается войти в аккаунт
 Found domains:
 gist.github.com
 winws2.exe
+
+## Flowseal/zapret-discord-youtube #19633
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19633
+Title: [Проблема] C ютубом и стимом
+
+Found domains:
+gist.github.com
+winws2.exe
+s.team
+akamaihd.net
+akamaitechnologies.com
+
+## Flowseal/zapret-discord-youtube #19660
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19660
+Title: [Проблема]
+
+Found domains:
+gist.github.com
+msftconnecttest.com
+winws2.exe
+
+Found IP/CIDR:
+1.1.1.1
+
+## Flowseal/zapret-discord-youtube #19669
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19669
+Title: [Проблема] Не грузится магазин стима
+
+Found domains:
+gist.github.com
+winws2.exe
+private-user-images.githubusercontent.com
 
 ## remittor/zapret-openwrt #241
 
