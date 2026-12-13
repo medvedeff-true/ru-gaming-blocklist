@@ -835,3 +835,5 @@ steam.tv
 steam-chat.com
 s.team
 steamgames.com
+
+winws2.exe

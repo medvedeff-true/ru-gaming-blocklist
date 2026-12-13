@@ -2579,7 +2579,6 @@ java.net.socket
 ## Flowseal/zapret-discord-youtube #6648
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/6648
-Title: [Проблема] Elden Ring - не подключается к серверам.
 
 Found domains:
 pingfast.app
@@ -6807,7 +6806,6 @@ winws.exe
 ## Flowseal/zapret-discord-youtube #11673
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/11673
-Title: [Проблема]
 
 Found domains:
 winws.exe
@@ -11433,6 +11431,37 @@ Found domains:
 gist.github.com
 winws2.exe
 private-user-images.githubusercontent.com
+
+## Flowseal/zapret-discord-youtube #19680
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19680
+Title: [Проблема] Не работает Стим
+
+Found domains:
+gist.github.com
+winws2.exe
+
+## Flowseal/zapret-discord-youtube #19694
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19694
+Title: [Проблема]
+
+Found domains:
+gist.github.com
+winws2.exe
+
+## Flowseal/zapret-discord-youtube #19706
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19706
+Title: [Проблема] сильно режется скорость интернета с включенным запретом
+
+Found domains:
+gist.github.com
+winws2.exe
+akamaihd.net
+s.team
+underlords.com
+playartifact.com
 
 ## remittor/zapret-openwrt #241
 
