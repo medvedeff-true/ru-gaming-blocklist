@@ -2446,6 +2446,7 @@ services.msc
 ## Flowseal/zapret-discord-youtube #6334
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/6334
+Title: [Проблема] у меня microsoft не грузит лицензию майнкрафта
 
 Found domains:
 services.msc
@@ -2787,7 +2788,6 @@ services.msc
 ## Flowseal/zapret-discord-youtube #7085
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/7085
-Title: Список исключений
 
 Found domains:
 microsoft.com
@@ -11462,6 +11462,61 @@ akamaihd.net
 s.team
 underlords.com
 playartifact.com
+
+## Flowseal/zapret-discord-youtube #19751
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19751
+Title: [Проблема] при включении zapret 2.0.0 интерфейс стим ломается
+
+Found domains:
+gist.github.com
+winws2.exe
+bgp.tools
+easy.ac
+fab.com
+quixel.se
+quixel.com
+eac-cdn.com
+paragon.com
+spyjinx.com
+3lateral.com
+hyprsense.com
+sketchfab.com
+artstation.com
+roborecall.com
+twinmotion.com
+cubicmotion.com
+playparagon.com
+realityscan.com
+radgametools.com
+easyanticheat.net
+shadowcomplex.com
+battlebreakers.com
+capturingreality.com
+unrealtournament.com
+js.hcaptcha.com
+s.team
+clngaa.com
+qtlglb.com
+comcast.net
+queniuqe.com
+edgesuite.net
+underlords.com
+slingshot.co.nz
+playartifact.com
+gstore.val.manlaxy.com
+
+## Flowseal/zapret-discord-youtube #19765
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19765
+Title: [Проблема] Не работает Стим
+
+Found domains:
+gist.github.com
+winws2.exe
+s.team
+akamaihd.net
+akamaitechnologies.com
 
 ## remittor/zapret-openwrt #241
 

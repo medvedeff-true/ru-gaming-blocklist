@@ -150,3 +150,9 @@ op.gg
 34.4.128.0/17
 
 gist.github.com
+
+winws2.exe
+blizzard.net
+worldofwarcraft.ru
+blzstatic.com
+bnetstorage.com
