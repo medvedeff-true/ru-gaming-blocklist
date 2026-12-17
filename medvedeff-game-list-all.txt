@@ -19498,3 +19498,5 @@ blizzard.net
 worldofwarcraft.ru
 blzstatic.com
 bnetstorage.com
+
+domain.example.abc

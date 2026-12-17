@@ -1164,3 +1164,10 @@ player-lifecycle-euc.publishing.riotgames.com
 eas-prod.pp.sgp.pvp.net
 
 winws2.exe
+
+domain.example.abc
+
+203.0.113.113/32
+172.64.151.57/32
+172.64.153.253/32
+172.65.252.238/32

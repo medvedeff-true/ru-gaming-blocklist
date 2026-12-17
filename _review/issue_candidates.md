@@ -5676,7 +5676,6 @@ services.msc
 ## Flowseal/zapret-discord-youtube #9881
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/9881
-Title: [Проблема] Бесконечное подключение к RTC в дискорде, а под конец выдает не установлен маршрутизатор.
 
 Found domains:
 services.msc
@@ -5708,7 +5707,6 @@ services.msc
 ## Flowseal/zapret-discord-youtube #9940
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/9940
-Title: [Проблема] запрет тупо вырубает интернет
 
 Found domains:
 services.msc
@@ -11517,6 +11515,17 @@ winws2.exe
 s.team
 akamaihd.net
 akamaitechnologies.com
+
+## Flowseal/zapret-discord-youtube #19801
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19801
+Title: [Проблема] Почти все стратегии ломают стим твич и вк
+
+Found domains:
+gist.github.com
+winws2.exe
+vk.com
+ttvnw.net
 
 ## remittor/zapret-openwrt #241
 
