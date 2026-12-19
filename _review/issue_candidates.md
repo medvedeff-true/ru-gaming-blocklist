@@ -11527,6 +11527,16 @@ winws2.exe
 vk.com
 ttvnw.net
 
+## Flowseal/zapret-discord-youtube #19863
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19863
+Title: [Проблема] Не работает EpicAuth
+
+Found domains:
+gist.github.com
+winws2.exe
+downdetector.com
+
 ## remittor/zapret-openwrt #241
 
 Source: https://github.com/remittor/zapret-openwrt/issues/241
