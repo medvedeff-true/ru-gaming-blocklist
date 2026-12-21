@@ -8376,7 +8376,6 @@ www.svoboda.org
 ## Flowseal/zapret-discord-youtube #13031
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/13031
-Title: [Проблема] Заблокировали скачивание с GitHub
 
 Found domains:
 githubassets.com
@@ -11527,10 +11526,18 @@ winws2.exe
 vk.com
 ttvnw.net
 
+## Flowseal/zapret-discord-youtube #19855
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19855
+Title: [Проблема] Бан в Call of Duty: Modern Warfare 4 (DMZ, WZ, MP) за zapret ¯\(°_o)/¯
+
+Found domains:
+gist.github.com
+winws2.exe
+
 ## Flowseal/zapret-discord-youtube #19863
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19863
-Title: [Проблема] Не работает EpicAuth
 
 Found domains:
 gist.github.com
