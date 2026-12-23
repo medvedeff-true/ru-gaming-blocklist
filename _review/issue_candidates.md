@@ -11544,6 +11544,16 @@ gist.github.com
 winws2.exe
 downdetector.com
 
+## Flowseal/zapret-discord-youtube #19915
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19915
+Title: [Проблема] Не грузит магазин стима
+
+Found domains:
+gist.github.com
+winws2.exe
+akamaihd.net
+
 ## remittor/zapret-openwrt #241
 
 Source: https://github.com/remittor/zapret-openwrt/issues/241
