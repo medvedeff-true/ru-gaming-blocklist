@@ -433,3 +433,5 @@ leaguereplays.com
 lolcdn.net
 lolpvp.net
 ru-red.lol.sgp.pvp.net.cdn.cloudflare.net
+
+vgc.exe

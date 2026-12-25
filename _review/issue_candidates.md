@@ -5975,6 +5975,14 @@ Found IP/CIDR:
 ::e
 1.1.1.1
 
+## Flowseal/zapret-discord-youtube #10111
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/10111
+Title: [Проблема] Валорант периодически рвет соединение VAN 185, VAN -102
+
+Found domains:
+services.msc
+
 ## Flowseal/zapret-discord-youtube #10141
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/10141
@@ -11553,6 +11561,33 @@ Found domains:
 gist.github.com
 winws2.exe
 akamaihd.net
+
+## Flowseal/zapret-discord-youtube #19936
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19936
+Title: Фикс стима
+
+Found domains:
+s.team
+akamaihd.net
+akamaitechnologies.com
+winws2.exe
+storage.googleapis.com
+blob.core.windows.net
+azureedge.net
+akamaized.net
+
+## Flowseal/zapret-discord-youtube #19947
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19947
+Title: [Проблема]  Запрет на дает играть в игру
+
+Found domains:
+gist.github.com
+winws2.exe
+blz-contentstack.com
+blzstatic.com
+bnetstorage.com
 
 ## remittor/zapret-openwrt #241
 

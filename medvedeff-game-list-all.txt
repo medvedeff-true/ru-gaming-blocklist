@@ -19500,3 +19500,6 @@ blzstatic.com
 bnetstorage.com
 
 domain.example.abc
+
+vgc.exe
+steam.com

@@ -8907,3 +8907,10 @@ pictures.zip
 ubisoftconnect.com
 
 winws2.exe
+
+battlenet.com
+blizzard.net
+worldofwarcraft.ru
+blz-contentstack.com
+blzstatic.com
+bnetstorage.com
