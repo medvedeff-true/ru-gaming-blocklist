@@ -1778,6 +1778,7 @@ pathofexile.com
 overwolf.com
 poecdn.com
 services.msc
+content.overwolf.com
 
 ## Flowseal/zapret-discord-youtube #4659
 
@@ -7752,7 +7753,6 @@ forum.kaspersky.com
 ## Flowseal/zapret-discord-youtube #12297
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/12297
-Title: [Проблема] Проблема с входом в Limbus Company
 
 Found domains:
 limbuscompanycdn.org
@@ -11588,6 +11588,39 @@ winws2.exe
 blz-contentstack.com
 blzstatic.com
 bnetstorage.com
+
+## Flowseal/zapret-discord-youtube #19963
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19963
+Title: [Предложение] Кнопка «Быстрая настройка» в service.bat (автодиагностика, фоновые тесты и автоустановка в 1 клик)
+
+Found domains:
+winws2.exe
+
+## Flowseal/zapret-discord-youtube #19969
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19969
+Title: [Проблема] Высокий пинг на европейский серверах майнкрафта
+
+Found domains:
+gist.github.com
+winws2.exe
+blobs.lua
+zapret-lib.lua
+zapret-antidpi.lua
+discord.media
+www.google.com
+
+## Flowseal/zapret-discord-youtube #19981
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19981
+Title: [Проблема] в стиме
+
+Found domains:
+gist.github.com
+winws2.exe
+s.team
+playartifact.com
 
 ## remittor/zapret-openwrt #241
 
