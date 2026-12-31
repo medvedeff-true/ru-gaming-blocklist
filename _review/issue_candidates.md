@@ -11589,6 +11589,20 @@ blz-contentstack.com
 blzstatic.com
 bnetstorage.com
 
+## Flowseal/zapret-discord-youtube #19957
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19957
+Title: [Проблема] Не работает ютуб вообще
+
+Found domains:
+gist.github.com
+winws2.exe
+www.youtube.com
+moscow.gldn.net
+mail.yandex.ru
+www.google.com
+googlevideo.com
+
 ## Flowseal/zapret-discord-youtube #19963
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19963
@@ -11621,6 +11635,24 @@ gist.github.com
 winws2.exe
 s.team
 playartifact.com
+
+## Flowseal/zapret-discord-youtube #20049
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/20049
+Title: [Проблема]
+
+Found domains:
+gist.github.com
+winws2.exe
+
+## Flowseal/zapret-discord-youtube #20051
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/20051
+Title: Как отключить рекламу ютуб
+
+Found domains:
+gist.github.com
+winws2.exe
 
 ## remittor/zapret-openwrt #241
 
